@@ -1,0 +1,4 @@
+out/
+out-repeat/
+node_modules/
+.DS_Store
